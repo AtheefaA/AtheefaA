@@ -11,6 +11,8 @@
   <a href="https://www.hackerrank.com/profile/atheefa1406"><img src="https://img.shields.io/badge/HackerRank-8A2BE2?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 </p>
 
+<p align="center"><a href="#-about-me">About</a> • <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> • <a href="#-featured-projects">Projects</a> • <a href="#-github-analytics">Analytics</a> • <a href="#-joke-terminal">Jokes</a></p>
+
 ## 👩‍💻 About Me
 
 <img src="./Profile.jpeg" align="right" width="200" alt="Sajarath Atheefa" />
@@ -24,6 +26,12 @@ I'm a final year **Computer Science Engineering** student who enjoys turning ide
 - 🌱 Currently strengthening advanced SQL and KPI analysis
 
 <br clear="right" />
+
+## 🔄 How I Work With Data
+
+<p align="center">
+  <img src="./pipeline.svg" width="100%" alt="Collect, clean, analyze, predict, visualize" />
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -76,8 +84,20 @@ A full-stack application for managing tasks, tracking workloads, monitoring prog
 
 ## 🧠 LeetCode Journey
 
+<details open>
+<summary><b>Show or hide my LeetCode stats</b></summary>
+<br />
+
 <p align="center">
   <a href="https://leetcode.com/u/sajarathatheefa/"><img src="https://leetcard.jacoblin.cool/sajarathatheefa?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode statistics" /></a>
+</p>
+
+</details>
+
+## 😄 Joke Terminal
+
+<p align="center">
+  <img src="./jokes.svg" width="100%" alt="Animated programming jokes, refreshed daily" />
 </p>
 
 ## 🐍 Contribution Snake
