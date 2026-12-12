@@ -26,6 +26,17 @@ JOKES = [
     ("What do you call 8 hobbits?", "A hobbyte."),
 ]
 
+QUOTES = [
+    "Small commits, steady progress.",
+    "Every bug is a lesson wearing a disguise.",
+    "Ship it, learn from it, improve it.",
+    "Good data asks better questions.",
+    "Curiosity is the best debugger.",
+    "Build it simple, then build it well.",
+    "Today's confusion is tomorrow's skill.",
+    "Innovation starts with a small experiment.",
+]
+
 PER_JOKE = 8  # seconds each joke stays on screen
 
 
@@ -69,4 +80,16 @@ def build(count=5):
     )
 
 
-Path(__file__).resolve().parent.parent.joinpath("jokes.svg").write_text(build(), encoding="utf-8")
+def quote():
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 90" width="860" height="90" '
+        'font-family="Georgia,serif">'
+        '<rect width="860" height="90" rx="14" fill="#0D1117" stroke="#30363D"/>'
+        '<text x="430" y="52" text-anchor="middle" font-size="21" font-style="italic" fill="#E6EDF3">'
+        f'{escape(random.choice(QUOTES))}<animate attributeName="opacity" values="0.4;1;0.4" dur="4s" repeatCount="indefinite"/></text></svg>'
+    )
+
+
+root = Path(__file__).resolve().parent.parent
+root.joinpath("jokes.svg").write_text(build(), encoding="utf-8")
+root.joinpath("quote.svg").write_text(quote(), encoding="utf-8")
