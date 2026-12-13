@@ -1,1 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 252" width="860" height="252" font-family="Segoe UI,Helvetica,Arial,sans-serif"><style>.p{animation:p 2.4s ease-in-out infinite alternate}@keyframes p{from{transform:translateY(-4px)}to{transform:translateY(4px)}}</style><rect width="860" height="252" rx="16" fill="#0D1117"/><text x="28" y="47" font-size="15" font-weight="700" fill="#C084FC">Languages</text><g class="p" style="animation-delay:-0.00s"><rect x="160" y="22" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="220" y="46" text-anchor="middle" font-size="14" fill="#E6EDF3">Python</text></g><g class="p" style="animation-delay:-0.23s"><rect x="294" y="22" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="354" y="46" text-anchor="middle" font-size="14" fill="#E6EDF3">Java</text></g><g class="p" style="animation-delay:-0.46s"><rect x="428" y="22" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="488" y="46" text-anchor="middle" font-size="14" fill="#E6EDF3">C#</text></g><g class="p" style="animation-delay:-0.69s"><rect x="562" y="22" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="622" y="46" text-anchor="middle" font-size="14" fill="#E6EDF3">JavaScript</text></g><text x="28" y="105" font-size="15" font-weight="700" fill="#C084FC">Web</text><g class="p" style="animation-delay:-0.92s"><rect x="160" y="80" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="220" y="104" text-anchor="middle" font-size="14" fill="#E6EDF3">HTML</text></g><g class="p" style="animation-delay:-1.15s"><rect x="294" y="80" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="354" y="104" text-anchor="middle" font-size="14" fill="#E6EDF3">CSS</text></g><g class="p" style="animation-delay:-1.38s"><rect x="428" y="80" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="488" y="104" text-anchor="middle" font-size="14" fill="#E6EDF3">React</text></g><g class="p" style="animation-delay:-1.61s"><rect x="562" y="80" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="622" y="104" text-anchor="middle" font-size="14" fill="#E6EDF3">Node.js</text></g><g class="p" style="animation-delay:-1.84s"><rect x="696" y="80" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="756" y="104" text-anchor="middle" font-size="14" fill="#E6EDF3">Express</text></g><text x="28" y="163" font-size="15" font-weight="700" fill="#C084FC">Data</text><g class="p" style="animation-delay:-2.07s"><rect x="160" y="138" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="220" y="162" text-anchor="middle" font-size="14" fill="#E6EDF3">SQL</text></g><g class="p" style="animation-delay:-2.30s"><rect x="294" y="138" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="354" y="162" text-anchor="middle" font-size="14" fill="#E6EDF3">Pandas</text></g><g class="p" style="animation-delay:-2.53s"><rect x="428" y="138" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="488" y="162" text-anchor="middle" font-size="14" fill="#E6EDF3">Power BI</text></g><g class="p" style="animation-delay:-2.76s"><rect x="562" y="138" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="622" y="162" text-anchor="middle" font-size="14" fill="#E6EDF3">Tableau</text></g><g class="p" style="animation-delay:-2.99s"><rect x="696" y="138" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="756" y="162" text-anchor="middle" font-size="14" fill="#E6EDF3">Excel</text></g><text x="28" y="221" font-size="15" font-weight="700" fill="#C084FC">Tools</text><g class="p" style="animation-delay:-3.22s"><rect x="160" y="196" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="220" y="220" text-anchor="middle" font-size="14" fill="#E6EDF3">Git</text></g><g class="p" style="animation-delay:-3.45s"><rect x="294" y="196" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="354" y="220" text-anchor="middle" font-size="14" fill="#E6EDF3">GitHub</text></g><g class="p" style="animation-delay:-3.68s"><rect x="428" y="196" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="488" y="220" text-anchor="middle" font-size="14" fill="#E6EDF3">VS Code</text></g><g class="p" style="animation-delay:-3.91s"><rect x="562" y="196" width="120" height="38" rx="19" fill="#161B22" stroke="#8B5CF6"/><text x="622" y="220" text-anchor="middle" font-size="14" fill="#E6EDF3">Figma</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424" font-family="Consolas, Menlo, monospace" xmlns:c2pa="http://c2pa.org/manifest">
+  <rect width="900" height="424" rx="18" fill="#0D1117"/>
+
+  <!-- Languages -->
+  <text x="28" y="50" font-size="17" font-weight="bold" fill="#BB9AF7">Languages</text>
+  <g>
+    <rect x="170" y="24" width="82" height="40" rx="10" fill="#1A1B27" stroke="#BB9AF7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <text x="211" y="49" font-size="15" text-anchor="middle" fill="#C0CAF5">Python</text>
+  </g>
+  <g>
+    <rect x="262" y="24" width="64" height="40" rx="10" fill="#1A1B27" stroke="#BB9AF7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.12s" repeatCount="indefinite"/>
+    </rect>
+    <text x="294" y="49" font-size="15" text-anchor="middle" fill="#C0CAF5">Java</text>
+  </g>
+  <g>
+    <rect x="336" y="24" width="118" height="40" rx="10" fill="#1A1B27" stroke="#BB9AF7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.24s" repeatCount="indefinite"/>
+    </rect>
+    <text x="395" y="49" font-size="15" text-anchor="middle" fill="#C0CAF5">JavaScript</text>
+  </g>
+  <g>
+    <rect x="464" y="24" width="55" height="40" rx="10" fill="#1A1B27" stroke="#BB9AF7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.36s" repeatCount="indefinite"/>
+    </rect>
+    <text x="491.5" y="49" font-size="15" text-anchor="middle" fill="#C0CAF5">SQL</text>
+  </g>
+
+  <!-- Web -->
+  <text x="28" y="106" font-size="17" font-weight="bold" fill="#7AA2F7">Web</text>
+  <g>
+    <rect x="170" y="80" width="64" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.48s" repeatCount="indefinite"/>
+    </rect>
+    <text x="202" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">HTML</text>
+  </g>
+  <g>
+    <rect x="244" y="80" width="55" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.60s" repeatCount="indefinite"/>
+    </rect>
+    <text x="271.5" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">CSS</text>
+  </g>
+  <g>
+    <rect x="309" y="80" width="73" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.72s" repeatCount="indefinite"/>
+    </rect>
+    <text x="345.5" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">React</text>
+  </g>
+  <g>
+    <rect x="392" y="80" width="91" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.84s" repeatCount="indefinite"/>
+    </rect>
+    <text x="437.5" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">Node.js</text>
+  </g>
+  <g>
+    <rect x="493" y="80" width="91" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="0.96s" repeatCount="indefinite"/>
+    </rect>
+    <text x="538.5" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">Express</text>
+  </g>
+  <g>
+    <rect x="594" y="80" width="91" height="40" rx="10" fill="#1A1B27" stroke="#7AA2F7" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.08s" repeatCount="indefinite"/>
+    </rect>
+    <text x="639.5" y="105" font-size="15" text-anchor="middle" fill="#C0CAF5">FastAPI</text>
+  </g>
+
+  <!-- Data -->
+  <text x="28" y="162" font-size="17" font-weight="bold" fill="#38BDF8">Data</text>
+  <g>
+    <rect x="170" y="136" width="82" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.20s" repeatCount="indefinite"/>
+    </rect>
+    <text x="211" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">Pandas</text>
+  </g>
+  <g>
+    <rect x="262" y="136" width="73" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.32s" repeatCount="indefinite"/>
+    </rect>
+    <text x="298.5" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">NumPy</text>
+  </g>
+  <g>
+    <rect x="345" y="136" width="100" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.44s" repeatCount="indefinite"/>
+    </rect>
+    <text x="395" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">Power BI</text>
+  </g>
+  <g>
+    <rect x="455" y="136" width="91" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.56s" repeatCount="indefinite"/>
+    </rect>
+    <text x="500.5" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">Tableau</text>
+  </g>
+  <g>
+    <rect x="556" y="136" width="73" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.68s" repeatCount="indefinite"/>
+    </rect>
+    <text x="592.5" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">Excel</text>
+  </g>
+  <g>
+    <rect x="639" y="136" width="82" height="40" rx="10" fill="#1A1B27" stroke="#38BDF8" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.80s" repeatCount="indefinite"/>
+    </rect>
+    <text x="680" y="161" font-size="15" text-anchor="middle" fill="#C0CAF5">Plotly</text>
+  </g>
+
+  <!-- AI / ML -->
+  <text x="28" y="218" font-size="17" font-weight="bold" fill="#E879F9">AI / ML</text>
+  <g>
+    <rect x="170" y="192" width="136" height="40" rx="10" fill="#1A1B27" stroke="#E879F9" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="1.92s" repeatCount="indefinite"/>
+    </rect>
+    <text x="238" y="217" font-size="15" text-anchor="middle" fill="#C0CAF5">Scikit-learn</text>
+  </g>
+  <g>
+    <rect x="316" y="192" width="64" height="40" rx="10" fill="#1A1B27" stroke="#E879F9" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.04s" repeatCount="indefinite"/>
+    </rect>
+    <text x="348" y="217" font-size="15" text-anchor="middle" fill="#C0CAF5">SHAP</text>
+  </g>
+  <g>
+    <rect x="390" y="192" width="172" height="40" rx="10" fill="#1A1B27" stroke="#E879F9" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.16s" repeatCount="indefinite"/>
+    </rect>
+    <text x="476" y="217" font-size="15" text-anchor="middle" fill="#C0CAF5">Machine Learning</text>
+  </g>
+
+  <!-- Database -->
+  <text x="28" y="274" font-size="17" font-weight="bold" fill="#9ECE6A">Database</text>
+  <g>
+    <rect x="170" y="248" width="118" height="40" rx="10" fill="#1A1B27" stroke="#9ECE6A" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.28s" repeatCount="indefinite"/>
+    </rect>
+    <text x="229" y="273" font-size="15" text-anchor="middle" fill="#C0CAF5">PostgreSQL</text>
+  </g>
+  <g>
+    <rect x="298" y="248" width="73" height="40" rx="10" fill="#1A1B27" stroke="#9ECE6A" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.40s" repeatCount="indefinite"/>
+    </rect>
+    <text x="334.5" y="273" font-size="15" text-anchor="middle" fill="#C0CAF5">MySQL</text>
+  </g>
+  <g>
+    <rect x="381" y="248" width="91" height="40" rx="10" fill="#1A1B27" stroke="#9ECE6A" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.52s" repeatCount="indefinite"/>
+    </rect>
+    <text x="426.5" y="273" font-size="15" text-anchor="middle" fill="#C0CAF5">MongoDB</text>
+  </g>
+
+  <!-- Tools -->
+  <text x="28" y="330" font-size="17" font-weight="bold" fill="#E0AF68">Tools</text>
+  <g>
+    <rect x="170" y="304" width="55" height="40" rx="10" fill="#1A1B27" stroke="#E0AF68" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.64s" repeatCount="indefinite"/>
+    </rect>
+    <text x="197.5" y="329" font-size="15" text-anchor="middle" fill="#C0CAF5">Git</text>
+  </g>
+  <g>
+    <rect x="235" y="304" width="82" height="40" rx="10" fill="#1A1B27" stroke="#E0AF68" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.76s" repeatCount="indefinite"/>
+    </rect>
+    <text x="276" y="329" font-size="15" text-anchor="middle" fill="#C0CAF5">GitHub</text>
+  </g>
+  <g>
+    <rect x="327" y="304" width="91" height="40" rx="10" fill="#1A1B27" stroke="#E0AF68" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="2.88s" repeatCount="indefinite"/>
+    </rect>
+    <text x="372.5" y="329" font-size="15" text-anchor="middle" fill="#C0CAF5">VS Code</text>
+  </g>
+  <g>
+    <rect x="428" y="304" width="73" height="40" rx="10" fill="#1A1B27" stroke="#E0AF68" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="3.00s" repeatCount="indefinite"/>
+    </rect>
+    <text x="464.5" y="329" font-size="15" text-anchor="middle" fill="#C0CAF5">Figma</text>
+  </g>
+  <g>
+    <rect x="511" y="304" width="73" height="40" rx="10" fill="#1A1B27" stroke="#E0AF68" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="3.12s" repeatCount="indefinite"/>
+    </rect>
+    <text x="547.5" y="329" font-size="15" text-anchor="middle" fill="#C0CAF5">Canva</text>
+  </g>
+
+  <!-- Deployment -->
+  <text x="28" y="386" font-size="17" font-weight="bold" fill="#F7768E">Deployment</text>
+  <g>
+    <rect x="170" y="360" width="91" height="40" rx="10" fill="#1A1B27" stroke="#F7768E" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="3.24s" repeatCount="indefinite"/>
+    </rect>
+    <text x="215.5" y="385" font-size="15" text-anchor="middle" fill="#C0CAF5">Netlify</text>
+  </g>
+  <g>
+    <rect x="271" y="360" width="82" height="40" rx="10" fill="#1A1B27" stroke="#F7768E" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="3.36s" repeatCount="indefinite"/>
+    </rect>
+    <text x="312" y="385" font-size="15" text-anchor="middle" fill="#C0CAF5">Render</text>
+  </g>
+  <g>
+    <rect x="363" y="360" width="64" height="40" rx="10" fill="#1A1B27" stroke="#F7768E" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3s" begin="3.48s" repeatCount="indefinite"/>
+    </rect>
+    <text x="395" y="385" font-size="15" text-anchor="middle" fill="#C0CAF5">Neon</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMzEwMWU2NC05NGE5LTRjMjctYjNmYy0zNjg5ODc3MDY2YzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaG4jaQUqkqpfY/93nXUxaKkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2OTg1MzM5MS0xMmQ1LTRmMmQtYjUxZS0xNDJkYzAwZmUxNjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoLrtdl3NLSCN/35gdo7wI/gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggFRWs4sOdpV9bwUuXDfv2nWLK2g+DInheyYxbs8Qg3ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEPxfb7HJ/kQbXHrRZE2blQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINeEc4c+AJowCKEx3dYso8jjoz3k2S81spRlWuhtWDLvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSwVZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQzMTAxZTY0LTk0YTktNGMyNy1iM2ZjLTM2ODk4NzcwNjZjMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjMxNDhjZDUxLTFiNjgtNDNlMy05OWUyLThlOGQ0MDc0NzNjNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCAVFaziw52lX1vBS5cN+/adYsraD4MieF7JjFuzxCDfKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNVA2aHcMxIkhHT2Y24j4BrjqT2fnq1SOdMYb5z8w4TCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggJHtW8NzC3Wzs4ZQueReebS8Yb4i608/uAnmojd20P/90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNCIEKhY+mhTEd4oF5yf5JeCjujQWJ+7L3aYpQWH+uLgTOPQ5bRZKdqY026CzWGJp28GpBbqxqyuAg1xOfQbr3M=</c2pa:manifest></metadata></svg>
