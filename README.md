@@ -11,6 +11,8 @@
   <a href="https://shafaportfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 👩‍💻 About Me
 
 <p align="center">
@@ -25,17 +27,23 @@ I'm a final year **Computer Science Engineering** student who enjoys turning ide
 - 🧠 Practising data structures and algorithms on LeetCode
 - 🌱 Currently strengthening advanced SQL and KPI analysis
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./tech.svg" width="100%" alt="Python, Java, C#, JavaScript, HTML, CSS, React, Node.js, Express, SQL, Pandas, Power BI, Tableau, Excel, Git, GitHub, VS Code, Figma" />
+  <img src="./tech.svg" width="100%" alt="Python, Java, JavaScript, HTML, CSS, React, Node.js, Express, SQL, Pandas, Power BI, Tableau, Excel, Git, GitHub, VS Code, Figma" />
 </p>
+
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
 
 ## 🔄 How I Work With Data
 
 <p align="center">
   <img src="./pipeline.svg" width="100%" alt="Collect, clean, analyze, predict, visualize" />
 </p>
+
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
 
 ## 🏆 Featured Projects
 
@@ -61,6 +69,8 @@ A full-stack application for managing tasks, tracking workloads, monitoring prog
 
 [![GitHub](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AtheefaA/TeamSyncIQ)
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 📈 GitHub Analytics
 
 <p align="center">
@@ -74,6 +84,8 @@ A full-stack application for managing tasks, tracking workloads, monitoring prog
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com/?user=AtheefaA&theme=tokyonight&ring=8A2BE2&fire=8A2BE2&currStreakLabel=8A2BE2&hide_border=true" alt="Current streak, longest streak and total contributions" /></a>
 </p>
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 🧠 LeetCode Journey
 
 <details open>
@@ -86,17 +98,27 @@ A full-stack application for managing tasks, tracking workloads, monitoring prog
 
 </details>
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AtheefaA/AtheefaA/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
 </p>
 
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
+
 ## 😄 Random Coding Joke
 
 <p align="center">
   <img src="./jokes.svg" width="100%" alt="Programming jokes" />
 </p>
+
+<p align="center">
+  <img src="./joke-girl.svg" width="100%" alt="A girl laughing at a programming joke on her laptop" />
+</p>
+
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
 
 ## ✨ Developer Quote
 
@@ -107,6 +129,8 @@ A full-stack application for managing tasks, tracking workloads, monitoring prog
 <p align="center">
   <img src="./coder.svg" width="100%" alt="A girl sitting at her desk and coding, with developer code typing below" />
 </p>
+
+<p align="center"><img src="./line.svg" width="100%" alt="" /></p>
 
 ## 🌐 Connect With Me
 
